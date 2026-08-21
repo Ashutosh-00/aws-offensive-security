@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.credentials
+creds.json
+*.pem
+loot/
+.DS_Store
